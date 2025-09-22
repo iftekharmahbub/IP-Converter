@@ -201,7 +201,7 @@ export default function Converter() {
                 {/* Output Field */}
                 <div className="outputField h-[100px] bg-[#e7ecef] rounded-lg ">
                     
-                        <div className="mt-2 mb- p-3 text-center font-mono font-medium text-xl">
+                        <div className="mt-2 mb- p-3 text-center font-mono font-medium text-xl overflow-auto">
                             {output}
                         </div>
                     
